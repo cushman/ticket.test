@@ -1,0 +1,405 @@
+{
+  "attractions": [
+    {
+      "id": "silver-dollar-city",
+      "name": "Silver Dollar City",
+      "category": "family",
+      "subcategory": "Theme Park",
+      "description": "Award-winning 1880s-themed amusement park with thrilling rides, shows, and crafts.",
+      "duration": 480,
+      "hours": {
+        "monday": { "open": "09:30", "close": "18:00" },
+        "tuesday": { "open": "09:30", "close": "18:00" },
+        "wednesday": { "open": "09:30", "close": "18:00" },
+        "thursday": { "open": "09:30", "close": "18:00" },
+        "friday": { "open": "09:30", "close": "19:00" },
+        "saturday": { "open": "09:30", "close": "19:00" },
+        "sunday": { "open": "09:30", "close": "18:00" }
+      },
+      "outdoorFriendly": true,
+      "weatherDependent": true,
+      "priceRange": "$$$"
+    },
+    {
+      "id": "dolly-parton-stampede",
+      "name": "Dolly Parton's Stampede",
+      "category": "shows",
+      "subcategory": "Dinner Show",
+      "description": "Spectacular dinner show featuring horse riding stunts, musical productions, and a four-course feast.",
+      "duration": 150,
+      "hours": {
+        "monday": { "open": "17:00", "close": "21:00" },
+        "tuesday": { "open": "17:00", "close": "21:00" },
+        "wednesday": { "open": "17:00", "close": "21:00" },
+        "thursday": { "open": "17:00", "close": "21:00" },
+        "friday": { "open": "17:00", "close": "21:00" },
+        "saturday": { "open": "14:00", "close": "21:00" },
+        "sunday": { "open": "14:00", "close": "21:00" }
+      },
+      "outdoorFriendly": false,
+      "weatherDependent": false,
+      "priceRange": "$$$$"
+    },
+    {
+      "id": "titanic-museum",
+      "name": "Titanic Museum",
+      "category": "museums",
+      "subcategory": "Museum",
+      "description": "Interactive museum where you become a passenger on the Titanic's maiden voyage.",
+      "duration": 120,
+      "hours": {
+        "monday": { "open": "09:00", "close": "17:00" },
+        "tuesday": { "open": "09:00", "close": "17:00" },
+        "wednesday": { "open": "09:00", "close": "17:00" },
+        "thursday": { "open": "09:00", "close": "17:00" },
+        "friday": { "open": "09:00", "close": "17:00" },
+        "saturday": { "open": "09:00", "close": "17:00" },
+        "sunday": { "open": "09:00", "close": "17:00" }
+      },
+      "outdoorFriendly": false,
+      "weatherDependent": false,
+      "priceRange": "$$"
+    },
+    {
+      "id": "table-rock-lake",
+      "name": "Table Rock Lake",
+      "category": "outdoor",
+      "subcategory": "Water Activities",
+      "description": "Beautiful lake perfect for swimming, boating, fishing, and water sports.",
+      "duration": 240,
+      "hours": {
+        "monday": { "open": "06:00", "close": "20:00" },
+        "tuesday": { "open": "06:00", "close": "20:00" },
+        "wednesday": { "open": "06:00", "close": "20:00" },
+        "thursday": { "open": "06:00", "close": "20:00" },
+        "friday": { "open": "06:00", "close": "20:00" },
+        "saturday": { "open": "06:00", "close": "20:00" },
+        "sunday": { "open": "06:00", "close": "20:00" }
+      },
+      "outdoorFriendly": true,
+      "weatherDependent": true,
+      "priceRange": "$"
+    },
+    {
+      "id": "sight-sound-theatre",
+      "name": "Sight & Sound Theatre",
+      "category": "shows",
+      "subcategory": "Theatre",
+      "description": "Epic biblical productions with incredible sets, live animals, and special effects.",
+      "duration": 180,
+      "hours": {
+        "monday": { "open": "14:00", "close": "21:00" },
+        "tuesday": { "open": "14:00", "close": "21:00" },
+        "wednesday": { "open": "14:00", "close": "21:00" },
+        "thursday": { "open": "14:00", "close": "21:00" },
+        "friday": { "open": "14:00", "close": "21:00" },
+        "saturday": { "open": "11:00", "close": "21:00" },
+        "sunday": { "open": "14:00", "close": "19:00" }
+      },
+      "outdoorFriendly": false,
+      "weatherDependent": false,
+      "priceRange": "$$$"
+    },
+    {
+      "id": "branson-landing",
+      "name": "Branson Landing",
+      "category": "shopping",
+      "subcategory": "Shopping & Entertainment",
+      "description": "Waterfront shopping, dining, and entertainment district with fountain show.",
+      "duration": 180,
+      "hours": {
+        "monday": { "open": "10:00", "close": "21:00" },
+        "tuesday": { "open": "10:00", "close": "21:00" },
+        "wednesday": { "open": "10:00", "close": "21:00" },
+        "thursday": { "open": "10:00", "close": "21:00" },
+        "friday": { "open": "10:00", "close": "21:00" },
+        "saturday": { "open": "10:00", "close": "21:00" },
+        "sunday": { "open": "12:00", "close": "18:00" }
+      },
+      "outdoorFriendly": true,
+      "weatherDependent": false,
+      "priceRange": "$$"
+    },
+    {
+      "id": "white-water",
+      "name": "White Water",
+      "category": "family",
+      "subcategory": "Water Park",
+      "description": "Exciting water park with slides, wave pools, and lazy river.",
+      "duration": 300,
+      "hours": {
+        "monday": { "open": "10:00", "close": "18:00" },
+        "tuesday": { "open": "10:00", "close": "18:00" },
+        "wednesday": { "open": "10:00", "close": "18:00" },
+        "thursday": { "open": "10:00", "close": "18:00" },
+        "friday": { "open": "10:00", "close": "19:00" },
+        "saturday": { "open": "10:00", "close": "19:00" },
+        "sunday": { "open": "10:00", "close": "18:00" }
+      },
+      "outdoorFriendly": true,
+      "weatherDependent": true,
+      "priceRange": "$$",
+      "seasonal": "summer"
+    },
+    {
+      "id": "butterfly-palace",
+      "name": "Butterfly Palace & Rainforest Adventure",
+      "category": "family",
+      "subcategory": "Indoor Attraction",
+      "description": "Walk among thousands of live tropical butterflies in this climate-controlled rainforest.",
+      "duration": 90,
+      "hours": {
+        "monday": { "open": "09:00", "close": "17:00" },
+        "tuesday": { "open": "09:00", "close": "17:00" },
+        "wednesday": { "open": "09:00", "close": "17:00" },
+        "thursday": { "open": "09:00", "close": "17:00" },
+        "friday": { "open": "09:00", "close": "17:00" },
+        "saturday": { "open": "09:00", "close": "17:00" },
+        "sunday": { "open": "09:00", "close": "17:00" }
+      },
+      "outdoorFriendly": false,
+      "weatherDependent": false,
+      "priceRange": "$$"
+    },
+    {
+      "id": "legend-in-concert",
+      "name": "Legends in Concert",
+      "category": "shows",
+      "subcategory": "Music Show",
+      "description": "World's greatest live tribute show featuring stars like Elvis, Whitney Houston, and more.",
+      "duration": 120,
+      "hours": {
+        "monday": { "open": "19:00", "close": "21:30" },
+        "tuesday": { "open": "19:00", "close": "21:30" },
+        "wednesday": { "open": "19:00", "close": "21:30" },
+        "thursday": { "open": "19:00", "close": "21:30" },
+        "friday": { "open": "19:00", "close": "21:30" },
+        "saturday": { "open": "15:00", "close": "21:30" },
+        "sunday": { "open": "15:00", "close": "21:30" }
+      },
+      "outdoorFriendly": false,
+      "weatherDependent": false,
+      "priceRange": "$$"
+    },
+    {
+      "id": "bigfoot-ziplines",
+      "name": "Bigfoot Adventure Ziplines",
+      "category": "outdoor",
+      "subcategory": "Adventure",
+      "description": "Thrilling zipline tours through the Ozark mountains with stunning views.",
+      "duration": 180,
+      "hours": {
+        "monday": { "open": "09:00", "close": "17:00" },
+        "tuesday": { "open": "09:00", "close": "17:00" },
+        "wednesday": { "open": "09:00", "close": "17:00" },
+        "thursday": { "open": "09:00", "close": "17:00" },
+        "friday": { "open": "09:00", "close": "17:00" },
+        "saturday": { "open": "09:00", "close": "17:00" },
+        "sunday": { "open": "09:00", "close": "17:00" }
+      },
+      "outdoorFriendly": true,
+      "weatherDependent": true,
+      "priceRange": "$$$"
+    },
+    {
+      "id": "lamberts-cafe",
+      "name": "Lambert's Cafe (Home of Throwed Rolls)",
+      "category": "dining",
+      "subcategory": "Restaurant",
+      "description": "Famous family restaurant where hot rolls are thrown to customers across the dining room.",
+      "duration": 90,
+      "hours": {
+        "monday": { "open": "10:30", "close": "20:00" },
+        "tuesday": { "open": "10:30", "close": "20:00" },
+        "wednesday": { "open": "10:30", "close": "20:00" },
+        "thursday": { "open": "10:30", "close": "20:00" },
+        "friday": { "open": "10:30", "close": "20:00" },
+        "saturday": { "open": "10:30", "close": "20:00" },
+        "sunday": { "open": "10:30", "close": "20:00" }
+      },
+      "outdoorFriendly": false,
+      "weatherDependent": false,
+      "priceRange": "$$"
+    },
+    {
+      "id": "branson-scenic-railway",
+      "name": "Branson Scenic Railway",
+      "category": "outdoor",
+      "subcategory": "Tours",
+      "description": "Scenic train ride through the Ozark foothills with beautiful mountain and valley views.",
+      "duration": 105,
+      "hours": {
+        "monday": { "open": "09:00", "close": "16:00" },
+        "tuesday": { "open": "09:00", "close": "16:00" },
+        "wednesday": { "open": "09:00", "close": "16:00" },
+        "thursday": { "open": "09:00", "close": "16:00" },
+        "friday": { "open": "09:00", "close": "16:00" },
+        "saturday": { "open": "09:00", "close": "16:00" },
+        "sunday": { "open": "09:00", "close": "16:00" }
+      },
+      "outdoorFriendly": true,
+      "weatherDependent": false,
+      "priceRange": "$$"
+    },
+    {
+      "id": "aquarium",
+      "name": "Wonders of Wildlife National Museum & Aquarium",
+      "category": "family",
+      "subcategory": "Aquarium",
+      "description": "One of America's largest aquariums with immersive wildlife exhibits.",
+      "duration": 180,
+      "hours": {
+        "monday": { "open": "10:00", "close": "18:00" },
+        "tuesday": { "open": "10:00", "close": "18:00" },
+        "wednesday": { "open": "10:00", "close": "18:00" },
+        "thursday": { "open": "10:00", "close": "18:00" },
+        "friday": { "open": "10:00", "close": "18:00" },
+        "saturday": { "open": "09:00", "close": "18:00" },
+        "sunday": { "open": "09:00", "close": "18:00" }
+      },
+      "outdoorFriendly": false,
+      "weatherDependent": false,
+      "priceRange": "$$$"
+    },
+    {
+      "id": "hatfield-mccoy-dinner-show",
+      "name": "Hatfield & McCoy Dinner Show",
+      "category": "shows",
+      "subcategory": "Dinner Show",
+      "description": "Hilarious family feud comedy show with an all-you-can-eat country feast.",
+      "duration": 120,
+      "hours": {
+        "monday": { "open": "17:00", "close": "20:30" },
+        "tuesday": { "open": "17:00", "close": "20:30" },
+        "wednesday": { "open": "17:00", "close": "20:30" },
+        "thursday": { "open": "17:00", "close": "20:30" },
+        "friday": { "open": "17:00", "close": "20:30" },
+        "saturday": { "open": "14:00", "close": "20:30" },
+        "sunday": { "open": "14:00", "close": "20:30" }
+      },
+      "outdoorFriendly": false,
+      "weatherDependent": false,
+      "priceRange": "$$$"
+    },
+    {
+      "id": "hollywood-wax-museum",
+      "name": "Hollywood Wax Museum",
+      "category": "family",
+      "subcategory": "Museum",
+      "description": "Interactive wax museum featuring lifelike figures of celebrities and movie characters.",
+      "duration": 90,
+      "hours": {
+        "monday": { "open": "09:00", "close": "20:00" },
+        "tuesday": { "open": "09:00", "close": "20:00" },
+        "wednesday": { "open": "09:00", "close": "20:00" },
+        "thursday": { "open": "09:00", "close": "20:00" },
+        "friday": { "open": "09:00", "close": "22:00" },
+        "saturday": { "open": "09:00", "close": "22:00" },
+        "sunday": { "open": "09:00", "close": "20:00" }
+      },
+      "outdoorFriendly": false,
+      "weatherDependent": false,
+      "priceRange": "$$"
+    },
+    {
+      "id": "shepard-of-the-hills",
+      "name": "Shepherd of the Hills Adventure Park",
+      "category": "outdoor",
+      "subcategory": "Outdoor Theater",
+      "description": "Historic outdoor drama and adventure park with ziplines and outdoor activities.",
+      "duration": 240,
+      "hours": {
+        "monday": { "open": "10:00", "close": "21:00" },
+        "tuesday": { "open": "10:00", "close": "21:00" },
+        "wednesday": { "open": "10:00", "close": "21:00" },
+        "thursday": { "open": "10:00", "close": "21:00" },
+        "friday": { "open": "10:00", "close": "21:00" },
+        "saturday": { "open": "10:00", "close": "21:00" },
+        "sunday": { "open": "10:00", "close": "21:00" }
+      },
+      "outdoorFriendly": true,
+      "weatherDependent": true,
+      "priceRange": "$$$"
+    },
+    {
+      "id": "parakeet-pete",
+      "name": "Parakeet Pete's Waterfront Zipline",
+      "category": "outdoor",
+      "subcategory": "Adventure",
+      "description": "Unique zipline experience over Lake Taneycomo in downtown Branson.",
+      "duration": 60,
+      "hours": {
+        "monday": { "open": "10:00", "close": "18:00" },
+        "tuesday": { "open": "10:00", "close": "18:00" },
+        "wednesday": { "open": "10:00", "close": "18:00" },
+        "thursday": { "open": "10:00", "close": "18:00" },
+        "friday": { "open": "10:00", "close": "20:00" },
+        "saturday": { "open": "10:00", "close": "20:00" },
+        "sunday": { "open": "10:00", "close": "18:00" }
+      },
+      "outdoorFriendly": true,
+      "weatherDependent": true,
+      "priceRange": "$$"
+    },
+    {
+      "id": "veterans-museum",
+      "name": "Veterans Memorial Museum",
+      "category": "museums",
+      "subcategory": "Museum",
+      "description": "Largest military history museum in the Midwest with over 2,000 exhibits.",
+      "duration": 120,
+      "hours": {
+        "monday": { "open": "09:00", "close": "17:00" },
+        "tuesday": { "open": "09:00", "close": "17:00" },
+        "wednesday": { "open": "09:00", "close": "17:00" },
+        "thursday": { "open": "09:00", "close": "17:00" },
+        "friday": { "open": "09:00", "close": "17:00" },
+        "saturday": { "open": "09:00", "close": "17:00" },
+        "sunday": { "open": "09:00", "close": "17:00" }
+      },
+      "outdoorFriendly": false,
+      "weatherDependent": false,
+      "priceRange": "$$"
+    },
+    {
+      "id": "fritz-adventure",
+      "name": "Fritz's Adventure",
+      "category": "family",
+      "subcategory": "Indoor Adventure",
+      "description": "Multi-level indoor adventure park with climbing walls, rope courses, and challenges.",
+      "duration": 180,
+      "hours": {
+        "monday": { "open": "10:00", "close": "19:00" },
+        "tuesday": { "open": "10:00", "close": "19:00" },
+        "wednesday": { "open": "10:00", "close": "19:00" },
+        "thursday": { "open": "10:00", "close": "19:00" },
+        "friday": { "open": "10:00", "close": "20:00" },
+        "saturday": { "open": "10:00", "close": "20:00" },
+        "sunday": { "open": "10:00", "close": "19:00" }
+      },
+      "outdoorFriendly": false,
+      "weatherDependent": false,
+      "priceRange": "$$"
+    },
+    {
+      "id": "presley-country-jubilee",
+      "name": "Presley's Country Jubilee",
+      "category": "shows",
+      "subcategory": "Music Show",
+      "description": "Original Branson family show featuring country music, comedy, and variety entertainment.",
+      "duration": 120,
+      "hours": {
+        "monday": { "open": "19:00", "close": "21:30" },
+        "tuesday": { "open": "19:00", "close": "21:30" },
+        "wednesday": { "open": "19:00", "close": "21:30" },
+        "thursday": { "open": "19:00", "close": "21:30" },
+        "friday": { "open": "19:00", "close": "21:30" },
+        "saturday": { "open": "14:00", "close": "21:30" },
+        "sunday": { "open": "14:00", "close": "19:00" }
+      },
+      "outdoorFriendly": false,
+      "weatherDependent": false,
+      "priceRange": "$$"
+    }
+  ]
+}

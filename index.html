@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Branson Smart Planner - Your Concierge in Your Pocket</title>
+  <meta name="description" content="Plan your perfect Branson vacation with smart itinerary suggestions based on weather, attraction hours, and your preferences.">
+  <link rel="stylesheet" href="/src/css/style.css">
+</head>
+<body>
+  <div class="app-container">
+    <!-- Header -->
+    <header class="header">
+      <div class="header-content">
+        <h1>🎭 Branson Smart Planner</h1>
+        <p class="tagline">Your Concierge in Your Pocket</p>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Step 1: Trip Details -->
+      <section id="trip-details-section" class="section active">
+        <div class="section-header">
+          <h2>Plan Your Trip</h2>
+          <p>Tell us about your visit to Branson</p>
+        </div>
+
+        <form id="trip-form" class="trip-form">
+          <div class="form-group">
+            <label for="check-in">Check-in Date</label>
+            <input type="date" id="check-in" name="checkIn" required>
+          </div>
+
+          <div class="form-group">
+            <label for="check-out">Check-out Date</label>
+            <input type="date" id="check-out" name="checkOut" required>
+          </div>
+
+          <div class="form-group">
+            <label for="party-size">Party Size</label>
+            <select id="party-size" name="partySize">
+              <option value="1">Just me</option>
+              <option value="2" selected>2 people</option>
+              <option value="3">3 people</option>
+              <option value="4">4 people</option>
+              <option value="5">5 people</option>
+              <option value="6+">6+ people</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>What are you interested in?</label>
+            <div class="checkbox-group">
+              <label class="checkbox-label">
+                <input type="checkbox" name="interests" value="shows">
+                <span>Shows & Entertainment</span>
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" name="interests" value="outdoor">
+                <span>Outdoor Activities</span>
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" name="interests" value="family">
+                <span>Family Attractions</span>
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" name="interests" value="dining">
+                <span>Dining Experiences</span>
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" name="interests" value="shopping">
+                <span>Shopping</span>
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" name="interests" value="museums">
+                <span>Museums & Culture</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="pace">Trip Pace</label>
+            <select id="pace" name="pace">
+              <option value="relaxed">Relaxed - 2-3 activities per day</option>
+              <option value="moderate" selected>Moderate - 3-4 activities per day</option>
+              <option value="packed">Packed - 5+ activities per day</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Generate My Itinerary</button>
+        </form>
+      </section>
+
+      <!-- Step 2: Loading State -->
+      <section id="loading-section" class="section">
+        <div class="loading-container">
+          <div class="spinner"></div>
+          <p>Creating your perfect itinerary...</p>
+          <p class="loading-detail">Checking weather, attraction hours, and optimizing your schedule</p>
+        </div>
+      </section>
+
+      <!-- Step 3: Itinerary Display -->
+      <section id="itinerary-section" class="section">
+        <div class="section-header">
+          <h2>Your Custom Itinerary</h2>
+          <div class="itinerary-actions">
+            <button id="edit-trip-btn" class="btn btn-secondary">Edit Trip Details</button>
+            <button id="save-itinerary-btn" class="btn btn-secondary">Save Itinerary</button>
+          </div>
+        </div>
+
+        <div id="weather-summary" class="weather-summary"></div>
+
+        <div id="itinerary-content" class="itinerary-content"></div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>&copy; 2026 Branson Smart Planner | Made with ❤️ for Branson visitors</p>
+    </footer>
+  </div>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>
